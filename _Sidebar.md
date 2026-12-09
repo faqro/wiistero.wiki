@@ -48,6 +48,7 @@
 * [Roadmap](Roadmap)
 
 ### More
+* [AI Usage Statement](Archived-Docs-AI-USAGE)
 * [Wiistero Design Plan](Archived-Docs-DESIGNPLAN)
 * [Wiistero TODO](Archived-Docs-TODO)
 * [Action frames (wire version 3)](Reference-Protocol-Action-Frames)
