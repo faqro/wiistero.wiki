@@ -23,6 +23,7 @@
 * [Nintendo Wii](Platforms-Wii)
 * [Nintendo 3DS](Platforms-3DS)
 * [Nintendo Wii U](Platforms-Wii-U)
+* [PlayStation Vita](Platforms-Vita)
 * [Android](Platforms-Android)
 * [iOS, tvOS, visionOS](Platforms-iOS)
 

@@ -34,7 +34,7 @@ Wiistero solves this by making serverless multiplayer widely available for nativ
 
 [Platform overview and support matrix](Platforms), then the page for your target:
 [Desktop (Windows, Linux, macOS)](Platforms-Desktop) · [Windows UWP](Platforms-UWP) · [Nintendo Wii](Platforms-Wii) ·
-[Nintendo 3DS](Platforms-3DS) · [Nintendo Wii U](Platforms-Wii-U) · [Android](Platforms-Android) · [iOS, tvOS, visionOS](Platforms-iOS)
+[Nintendo 3DS](Platforms-3DS) · [Nintendo Wii U](Platforms-Wii-U) · [PlayStation Vita](Platforms-Vita) · [Android](Platforms-Android) · [iOS, tvOS, visionOS](Platforms-iOS)
 
 ## Reference
 
