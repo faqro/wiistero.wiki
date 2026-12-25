@@ -24,6 +24,7 @@
 * [Nintendo 3DS](Platforms-3DS)
 * [Nintendo Wii U](Platforms-Wii-U)
 * [PlayStation Vita](Platforms-Vita)
+* [Nintendo DS (experimental)](Platforms-NDS)
 * [Android](Platforms-Android)
 * [iOS, tvOS, visionOS](Platforms-iOS)
 
